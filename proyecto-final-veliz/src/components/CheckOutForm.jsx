@@ -52,7 +52,7 @@ return (
           />
 
           <input
-            type="text"
+            type="number"
             placeholder="Telefono"
             name="phone"
             value={userData.phone}
